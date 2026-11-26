@@ -1,0 +1,8 @@
+{
+  "enabledPlugins": {
+    "hatblock@madoclock": true
+  },
+  "permissions": {
+    "additionalDirectories": ["../Hattery", "../MadMind"]
+  }
+}

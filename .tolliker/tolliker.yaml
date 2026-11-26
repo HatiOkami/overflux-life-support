@@ -1,0 +1,29 @@
+# Tolliker du projet : ce qui spécialise le HatBlock pour ce dépôt.
+# Posé par `hatblock.py tolliker <dépôt>`, puis rempli par le projet. Le Hat du projet est déclaré
+# dans ../Hattery/_tools/hatblock.yaml, pas ici.
+
+# Vérifications lancées par le Testeur QA et par le Développeur avant de rendre la main.
+# Une commande par ligne, lancée depuis la racine du dépôt. Vide : à remplir au premier choix technique.
+checks:
+  test: ""
+  lint: ""
+  typecheck: ""
+  build: ""
+
+# Codegraph : outil en ligne de commande, sans MCP. Régénéré et versionné à chaque /ship.
+codegraph:
+  build: "" # commande qui (re)construit le codegraph dans `output`
+  query: "" # commande de recherche, avec {requete} à la place de la question
+  output: .codegraph
+
+# Skills du Tolliker (.claude/skills/<nom>/SKILL.md) et l'agent qu'ils spécialisent.
+# Le Lead les nomme à l'agent au moment de lui confier une tâche.
+skills: {}
+  # pixi-electron: developer
+  # idle-economy: designer
+
+# Dossiers qu'aucune IA ne lit ni ne modifie (dessins originaux, assets de Hati).
+protected: []
+
+# Branche de base des itérations et des pull requests.
+base_branch: main
