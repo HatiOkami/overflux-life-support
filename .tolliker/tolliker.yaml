@@ -10,10 +10,14 @@ checks:
   typecheck: ""
   build: ""
 
-# Codegraph : outil en ligne de commande, sans MCP. Régénéré et versionné à chaque /ship.
+# Codegraph : @colbymchenry/codegraph, en ligne de commande seulement (jamais son serveur MCP).
+# Versionné dans `output`, reconstruit à chaque /ship. Langages lus : TypeScript, JavaScript, Python, C#,
+# Rust et d'autres ; pas le GDScript. Télémétrie coupée sur la machine : `codegraph telemetry off`.
 codegraph:
-  build: "" # commande qui (re)construit le codegraph dans `output`
-  query: "" # commande de recherche, avec {requete} à la place de la question
+  init: "codegraph init" # première fois seulement, quand `output` n'existe pas
+  build: "codegraph index" # reconstruction complète, à chaque /ship
+  query: "codegraph explore \"{requete}\"" # symboles, sources et chemins d'appel en une commande
+  impact: "codegraph impact {symbole}" # ce qui dépend d'un symbole
   output: .codegraph
 
 # Skills du Tolliker (.claude/skills/<nom>/SKILL.md) et l'agent qu'ils spécialisent.
