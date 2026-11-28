@@ -5,10 +5,10 @@
 # Vérifications lancées par le Testeur QA et par le Développeur avant de rendre la main.
 # Une commande par ligne, lancée depuis la racine du dépôt. Vide : à remplir au premier choix technique.
 checks:
-  test: ""
-  lint: ""
-  typecheck: ""
-  build: ""
+  test: "dotnet test Overflux.sln"
+  lint: "dotnet format Overflux.sln --verify-no-changes"
+  typecheck: "dotnet build Overflux.sln -warnaserror"
+  build: "godot-mono --headless --export-release \"Windows Desktop\" build/windows/Overflux.exe"
 
 # Codegraph : @colbymchenry/codegraph, en ligne de commande seulement (jamais son serveur MCP).
 # Versionné dans `output`, reconstruit à chaque /ship. Langages lus : TypeScript, JavaScript, Python, C#,
@@ -22,7 +22,8 @@ codegraph:
 
 # Skills du Tolliker (.claude/skills/<nom>/SKILL.md) et l'agent qu'ils spécialisent.
 # Le Lead les nomme à l'agent au moment de lui confier une tâche.
-skills: {}
+skills:
+  godot-csharp: developer
   # pixi-electron: developer
   # idle-economy: designer
 
