@@ -2,6 +2,9 @@
 # Posé par `hatblock.py tolliker <dépôt>`, puis rempli par le projet. Le Hat du projet est déclaré
 # dans ../Hattery/_tools/hatblock.yaml, pas ici.
 
+# Ce que fait le projet, en une phrase : le rôle affiché en tête de son README (généré par `hatblock.py readme`).
+description: "Jeu vidéo « Overflux : Life Support » (Godot 4 .NET, C#), construit par le HatBlock et son Tolliker."
+
 # Vérifications lancées par le Testeur QA et par le Développeur avant de rendre la main.
 # Une commande par ligne, lancée depuis la racine du dépôt. Vide : à remplir au premier choix technique.
 checks:
