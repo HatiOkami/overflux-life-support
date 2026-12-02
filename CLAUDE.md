@@ -8,5 +8,6 @@ Ce dépôt porte le Tolliker du projet ; il est construit par le HatBlock (`/hat
 - **Une réponse vaut par ses preuves** : fichiers, tests ou configuration consultés (chemin, lignes, commit), et ce qui n'a pas été vérifié.
 - **Aller et retour** : une décision du Hat implémentée ici est vérifiée dans le code ; le fait vérifié revient dans le Hat en nœud `QST`, avec sa date et le commit examiné.
 - **Spécifications** : ce qui est voulu vit dans le Hat (`05-outputs/`), rattaché aux modules ; un écart avec le code est une contradiction, jamais aplanie.
+- **Commits** : la première ligne en anglais, le corps en français (Hatter's Code).
 - **Hati** : les agents s'adressent à l'utilisateur en l'appelant Hati.
 <!-- hattery:end -->
