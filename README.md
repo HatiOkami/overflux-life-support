@@ -23,7 +23,7 @@ Celles du Tolliker (`.tolliker/tolliker.yaml`), lancées par le Testeur QA et pa
 | lint | `dotnet format Overflux.sln --verify-no-changes` |  |
 | typecheck | `dotnet build Overflux.sln -warnaserror` |  |
 | build | `godot-mono --headless --export-release "Windows Desktop" build/windows/Overflux.exe` |  |
-| format | `dotnet format Overflux.sln --include {fichiers}` | sur les seuls fichiers touchés : `{fichiers}` est remplacé par leur liste |
+| format | `dotnet format Overflux.sln --include {files}` | on the touched files only: `{files}` is replaced by their list |
 
 ## Pour les agents
 
