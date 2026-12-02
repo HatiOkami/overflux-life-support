@@ -7,7 +7,11 @@ Son Hat est `live-overflux-life-support` (`../Hattery/live-overflux-life-support
 
 ## Mise en route
 
-Le dépôt ne contient pas encore de code à installer.
+Installer, depuis la racine du dépôt :
+
+```powershell
+dotnet restore Overflux.sln
+```
 
 ## Vérifications
 
@@ -19,6 +23,7 @@ Celles du Tolliker (`.tolliker/tolliker.yaml`), lancées par le Testeur QA et pa
 | lint | `dotnet format Overflux.sln --verify-no-changes` |  |
 | typecheck | `dotnet build Overflux.sln -warnaserror` |  |
 | build | `godot-mono --headless --export-release "Windows Desktop" build/windows/Overflux.exe` |  |
+| format | `dotnet format Overflux.sln --include {fichiers}` | sur les seuls fichiers touchés : `{fichiers}` est remplacé par leur liste |
 
 ## Pour les agents
 

@@ -1,6 +1,7 @@
 # Tolliker du projet : ce qui spécialise le HatBlock pour ce dépôt.
 # Posé par `hatblock.py tolliker <dépôt>`, puis rempli par le projet. Le Hat du projet est déclaré
-# dans ../Hattery/_tools/hatblock.yaml, pas ici.
+# dans ../Hattery/_tools/hatblock.yaml, pas ici. Les garde-fous du HatBlock (plugin, hooks/) lisent
+# `git` et `protected` : ils s'appliquent que la séance soit ouverte à la racine de MadOClock ou ici.
 
 # Ce que fait le projet, en une phrase : le rôle affiché en tête de son README (généré par `hatblock.py readme`).
 description: "Jeu vidéo « Overflux : Life Support » (Godot 4 .NET, C#), construit par le HatBlock et son Tolliker."
@@ -12,14 +13,21 @@ nature: jeu-video
 
 # Vérifications lancées par le Testeur QA et par le Développeur avant de rendre la main.
 # Une commande par ligne, lancée depuis la racine du dépôt. Vide : à remplir au premier choix technique.
+# `install` ne sert qu'avant un lot de tâches en parallèle : le Lead le lance une fois, jamais les agents
+# (deux restaurations simultanées se marchent dessus). Les commandes seront ajustées par le Lead à ce qui
+# tourne réellement à la fin de l'IT-001 (T-3b).
 checks:
+  install: "dotnet restore Overflux.sln"
   test: "dotnet test Overflux.sln"
   lint: "dotnet format Overflux.sln --verify-no-changes"
   typecheck: "dotnet build Overflux.sln -warnaserror"
   build: "godot-mono --headless --export-release \"Windows Desktop\" build/windows/Overflux.exe"
+  e2e: "" # pas de parcours automatisé : la scène et l'exécutable se vérifient par Hati (« À vérifier par Hati »)
+  format: "dotnet format Overflux.sln --include {fichiers}" # sur les seuls fichiers touchés : `{fichiers}` est remplacé par leur liste
 
 # Codegraph : @colbymchenry/codegraph, en ligne de commande seulement (jamais son serveur MCP).
-# Versionné dans `output`, reconstruit à chaque /ship. Langages lus : TypeScript, JavaScript, Python, C#,
+# Index local dans `output` : seul son `.gitignore` est versionné, la base reste sur la machine (un clone
+# neuf lance `init`). Reconstruit à chaque /ship ; `codegraph sync` le remet à jour entre-temps. Langages lus : TypeScript, JavaScript, Python, C#,
 # Rust et d'autres ; pas le GDScript. Télémétrie coupée sur la machine : `codegraph telemetry off`.
 codegraph:
   init: "codegraph init" # première fois seulement, quand `output` n'existe pas
@@ -32,10 +40,19 @@ codegraph:
 # Le Lead les nomme à l'agent au moment de lui confier une tâche.
 skills:
   godot-csharp: developer
-  # pixi-electron: developer
-  # idle-economy: designer
 
-# Dossiers qu'aucune IA ne lit ni ne modifie (dessins originaux, assets de Hati).
+# Zones du code et les skills qui les accompagnent. Deux tâches d'une itération ne partent en parallèle
+# que si elles touchent des zones disjointes ; le Lead écrit alors le contrat du lot (noms partagés,
+# producteur, consommateur) dans l'itération. Vide : les tâches de code s'enchaînent (le squelette naît
+# à l'IT-001 ; les zones viendront avec lui, par exemple Overflux.Core/ et le projet Godot).
+zones: {}
+
+# Garde-fous git (hooks du HatBlock). Toujours refusés : `git commit -a`, le push forcé, `gh pr merge`.
+git:
+  forbidden_branches: [] # ni source ni cible : checkout, merge, rebase, pull, push, PR, reset
+
+# Dossiers qu'aucune IA ne lit ni ne modifie (dessins originaux, assets de Hati). Bloqués par les hooks
+# du HatBlock ; les lister aussi dans le `.ignore` du dépôt pour qu'une recherche large les saute.
 protected: []
 
 # Branche de base des itérations et des pull requests.
