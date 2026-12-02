@@ -5,6 +5,11 @@
 # Ce que fait le projet, en une phrase : le rôle affiché en tête de son README (généré par `hatblock.py readme`).
 description: "Jeu vidéo « Overflux : Life Support » (Godot 4 .NET, C#), construit par le HatBlock et son Tolliker."
 
+# Nature du produit : jeu-video, jeu-de-societe, jeu-de-role, application ou site. Elle dit aux agents
+# ce qu'est un état utilisable, ce qui se vérifie par commande et ce qui revient à Hati (skill commun
+# `project-kinds` du HatBlock).
+nature: jeu-video
+
 # Vérifications lancées par le Testeur QA et par le Développeur avant de rendre la main.
 # Une commande par ligne, lancée depuis la racine du dépôt. Vide : à remplir au premier choix technique.
 checks:
