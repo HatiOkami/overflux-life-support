@@ -7,5 +7,6 @@ Ce dépôt porte le Tolliker du projet ; il est construit par le HatBlock (`/hat
 - **Question sur le produit** : suivre `../Hattery/_tools/procedures/code.md`. Ordre : Hat, registre, questions résolues, vue d'architecture (`../Hattery/live-overflux-life-support/01-state/architecture.md`), codegraph du dépôt, puis seulement l'exploration.
 - **Une réponse vaut par ses preuves** : fichiers, tests ou configuration consultés (chemin, lignes, commit), et ce qui n'a pas été vérifié.
 - **Aller et retour** : une décision du Hat implémentée ici est vérifiée dans le code ; le fait vérifié revient dans le Hat en nœud `QST`, avec sa date et le commit examiné.
-- **Spécifications** : ce qui est voulu vit dans le Hat (`05-outputs/`), rattaché aux modules ; un écart avec le code est une contradiction, jamais aplanie. Les agents s'adressent à l'utilisateur en l'appelant Hati.
+- **Spécifications** : ce qui est voulu vit dans le Hat (`05-outputs/`), rattaché aux modules ; un écart avec le code est une contradiction, jamais aplanie.
+- **Hati** : les agents s'adressent à l'utilisateur en l'appelant Hati.
 <!-- hattery:end -->
