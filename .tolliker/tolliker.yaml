@@ -39,7 +39,7 @@ codegraph:
 # Skills du Tolliker (.claude/skills/<nom>/SKILL.md) et l'agent qu'ils spécialisent.
 # Le Lead les nomme à l'agent au moment de lui confier une tâche.
 skills:
-  godot-csharp: developer
+  overflux-life-support-code: [developer, architect]
 
 # Zones du code et les skills qui les accompagnent. Deux tâches d'une itération ne partent en parallèle
 # que si elles touchent des zones disjointes ; le Lead écrit alors le contrat du lot (noms partagés,

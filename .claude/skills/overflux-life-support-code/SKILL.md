@@ -1,11 +1,11 @@
 ---
-name: godot-csharp
-description: Code d'Overflux sous Godot 4 .NET en C# — deux projets (Overflux.Core sans Godot, projet Godot qui affiche et transmet), tests xUnit, conventions C#, entrées par InputMap (souris, clavier, manette), pièges Godot 3/4. À charger pour toute tâche de code du Développeur sur ce dépôt, après hatblock:game-code-foundations.
+name: overflux-life-support-code
+description: Carte du code d'Overflux, jeu vidéo sous Godot 4 .NET en C# — deux projets (Overflux.Core sans Godot, projet Godot qui affiche et transmet), tests xUnit, conventions C#, entrées par InputMap (souris, clavier, manette), pièges Godot 3/4. À charger pour toute tâche de code d'Overflux (Développeur, Architecte), après hatblock:game-code-foundations.
 ---
 
-# Godot 4 .NET en C# (Overflux)
+# Code d'Overflux
 
-Suite spécialisée de `hatblock:game-code-foundations` : ses règles valent, celles-ci les précisent. Source : DRE00001, DRE00002, DRE00004 (acceptés). Les noms de solution et de projets sont provisoires ; le code fait foi.
+Skill du Tolliker d'Overflux, le jeu vidéo : il spécialise le Développeur et l'Architecte du HatBlock pour ce projet. Suite spécialisée de `hatblock:game-code-foundations` : ses règles valent, celles-ci les précisent. Source : DRE00001, DRE00002, DRE00004, DRE00020 (acceptés). Les noms de solution et de projets sont provisoires ; le code fait foi.
 
 ## Deux projets, une frontière
 
